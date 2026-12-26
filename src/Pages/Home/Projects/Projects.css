@@ -24,6 +24,19 @@
 .Projects .hoverContainer {
   width: 100%;
   height: 100%;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: var(--text-base);
+}
+
+.Projects .hoverContainer.atropos-active {
+  z-index: 2;
+}
+
+.Projects .hoverContainer:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 4px;
 }
 
 .Projects .project {
