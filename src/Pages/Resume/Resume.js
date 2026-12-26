@@ -1,13 +1,11 @@
 import './Resume.css'
 
-import { Link } from 'react-router-dom'
-
 import resume_hero_colored from '../../img/resume_hero_colored.svg'
 import arrow_top_right_light from '../../img/icons/arrow_top_right_light.svg'
 
 export default function Resume () {
   return (
-    <div class='Resume'>
+    <div className='Resume'>
       <img src={resume_hero_colored} alt='resume' className='resume_hero' />
 
       <div className='details'>
@@ -16,18 +14,18 @@ export default function Resume () {
             <p className='header'>Education</p>
             <div className='title'>
               <div>
-                <p className='name'>
-                  Algonquin College of Applied Arts and Technology
-                </p>
+                <p className='name'>Algonquin College</p>
               </div>
-              <p className='date'>Class of 2022</p>
+              <p className='position'>Mobile Application Development and Design</p>
+              <p className='date'>Sep 2020 — Apr 2022</p>
             </div>
             <ul>
+              <li>College Diploma, GPA: 4.0</li>
               <li>
-                Mobile Application Development and Design, Business Mobile
-                Industry, Positive Psychology
+                Cross-Platform Application Development, JS Application
+                Development, User Experience Design, User Interface Design,
+                Android/iOS Development
               </li>
-              <li>{`(GPA 4.0)`}</li>
             </ul>
           </section>
 
@@ -35,9 +33,11 @@ export default function Resume () {
             <p className='header'>Skills</p>
             <ul>
               <li>Full-Stack Development</li>
+              <li>Frontend and Backend Development</li>
               <li>UI/UX Design and Development</li>
-              <li>Communication and collaboration</li>
-              <li>Working in agile and scrum-based environments</li>
+              <li>Management &amp; Project Management</li>
+              <li>Communication and Collaboration</li>
+              <li>Agile and Scrum-Based Development</li>
             </ul>
           </section>
 
@@ -46,29 +46,45 @@ export default function Resume () {
             <ul>
               <li>React Native, ReactJS, NextJS</li>
               <li>NodeJS, ExpressJS, MongoDB, Firebase</li>
-              <li>JavaScript, TypeScript, HTML, CSS, SASS</li>
-              <li>.NET 8 (MVC), Microsoft Dataverse, Microsoft Power Apps</li>
-              <li>Azure DevOps, Kubernetes</li>
+              <li>C#, JavaScript, TypeScript, HTML, CSS, SASS</li>
+              <li>REST APIs, API Integration</li>
+              <li>
+                .NET 8 (MVC), Microsoft Dataverse, Microsoft Power Apps, Power
+                Platform
+              </li>
+              <li>Azure DevOps, Kubernetes, CI/CD, Git</li>
+              <li>Web Accessibility (WCAG 2.1 AA), Responsive Web Development</li>
               <li>Web3, EthersJS</li>
-              <li>Adobe Suite, Aﬃnity Suite, Figma</li>
+              <li>Adobe Suite, Figma, Affinity Suite</li>
               <li>
-                Visual design, interactive prototyping, wireframing, user flows,
-                mockups
+                Visual Design, Interactive Prototyping, Wireframing, User Flows,
+                Mockups
               </li>
               <li>
-                User research, usability testing, information architecture
+                User Research, Usability Testing, Information Architecture
               </li>
+            </ul>
+          </section>
+
+          <section className='languages'>
+            <p className='header'>Languages</p>
+            <ul>
+              <li>English — Native proficiency</li>
+              <li>French — Native proficiency</li>
+              <li>Japanese — Elementary proficiency</li>
+              <li>Tagalog — Elementary proficiency</li>
             </ul>
           </section>
 
           <section className='download'>
             <p className='header'>Download</p>
-            <Link
-              to='https://drive.google.com/drive/folders/1PyRM405cnmUgB1yCpyKRiSmM863IQ-6H?usp=share_link'
+            <a
+              href='https://drive.google.com/file/d/1Y69oZh3mHmJ0-x2PM4wO17jFRjotH7Bg/view?usp=drivesdk'
               target='_blank'
+              rel='noopener noreferrer'
             >
               Download PDF <img src={arrow_top_right_light} alt='arrow' />
-            </Link>
+            </a>
           </section>
         </div>
 
@@ -90,31 +106,44 @@ export default function Resume () {
                   <p className='date'>Aug 2025 — Present</p>
                 </div>
                 <p>
-                  Led development and maintenance of the public-facing web
-                  application for the Enterprise Grant and Contribution System
-                  (EGCS) using .NET 8 (MVC) and Microsoft Dataverse; modernized
-                  the grant application process from paper-based to digital,
-                  delivering improved user interfaces and streamlined service
-                  delivery for the DFO.
+                  Develop and maintain the public-facing Enterprise Grant and
+                  Contribution System (EGCS) using .NET 8 (MVC), Microsoft
+                  Dataverse, and Power Apps, modernizing the grant application
+                  process from paper-based to digital and improving service
+                  delivery.
                 </p>
                 <p>
-                  Provided technical advice on software solution development,
-                  testing, and integration to support service delivery for EGCS
-                  and DFO program oﬃcers and stakeholders.
+                  Provide technical guidance on solution design, development,
+                  testing, integration, and deployment for EGCS, supporting
+                  program officers and stakeholders.
                 </p>
                 <p>
-                  Developed business solutions in Microsoft Power Apps to
-                  support the MVC architecture.
+                  Led the mobile responsiveness initiative for EGCS by analyzing
+                  application architecture, defining technical requirements,
+                  decomposing work into deliverable stories, estimating effort
+                  and timelines, coordinating implementation activities, and
+                  tracking project progress.
                 </p>
                 <p>
-                  Configured and deployed release pipelines in Power Apps, Azure
-                  DevOps, and Kubernetes.
+                  Mentored team members on mobile-first development practices,
+                  delivered technical presentations on responsive design
+                  approaches, and conducted code reviews to support consistent
+                  implementation across the application.
                 </p>
                 <p>
-                  Created and rolled out team coding guidelines and
-                  documentation on project architecture, coding practices, and
-                  Git workflows, resulting in higher team eﬃciency and cleaner
-                  code architecture and versioning.
+                  Configure and manage CI/CD and release pipelines using Azure
+                  DevOps, Power Apps, and Kubernetes, supporting application
+                  deployment across development and production environments.
+                </p>
+                <p>
+                  Establish coding standards, Git workflows, and architecture
+                  documentation, improving code quality, consistency, and team
+                  efficiency.
+                </p>
+                <p>
+                  Communicate project status, milestones, and technical
+                  decisions to management and stakeholders throughout
+                  development.
                 </p>
               </div>
 
@@ -122,9 +151,7 @@ export default function Resume () {
                 <div className='title'>
                   <div>
                     <p className='name'>The Interactive Abode</p>
-                    <p className='position'>
-                      Frontend and Lead Mobile Developer
-                    </p>
+                    <p className='position'>Frontend Developer</p>
                   </div>
                   <p className='date'>May 2023 — Mar 2024</p>
                 </div>
@@ -149,17 +176,16 @@ export default function Resume () {
                   <p className='date'>Nov 2022 — Jan 2023</p>
                 </div>
                 <p>
-                  Resolve various bugs across web and mobile application,
-                  implement new features and improve existing functionality.
-                  Create administrative dashboard solution to manage customer
-                  data.
+                  Resolved bugs, implemented new features, and improved
+                  functionality across web and mobile applications.
                 </p>
+                <p>Created administrative dashboard to manage customer data.</p>
               </div>
 
               <div className='job'>
                 <div className='title'>
                   <div>
-                    <p className='name'>Vuzec</p>
+                    <p className='name'>Vuzec Inc</p>
                     <p className='position'>
                       Senior Frontend Developer & UI/UX Designer
                     </p>
@@ -169,16 +195,18 @@ export default function Resume () {
                 <p>
                   Fully model and develop custom web3 applications for buying,
                   selling and exchanging financial assets. Fully engineer UI/UX
-                  prototypes for company solutions. Create React/NextJS trading
-                  application; fully reusable and responsive components, custom
-                  form scripts, custom hooks.
+                  prototypes for company solutions.
+                </p>
+                <p>
+                  Created fully reusable and responsive React/NextJS trading
+                  application with custom components, forms, and hooks.
                 </p>
               </div>
 
               <div className='job'>
                 <div className='title'>
                   <div>
-                    <p className='name'>InteliDevs</p>
+                    <p className='name'>Applied Client Project</p>
                     <p className='position'>
                       Design Lead and Full Stack Developer
                     </p>
@@ -186,10 +214,13 @@ export default function Resume () {
                   <p className='date'>Jan 2021 — Apr 2022</p>
                 </div>
                 <p>
-                  With a team, developed an Android/iOS social media app to help
-                  tenants connect with each other. Guide team through full UI/UX
-                  process including research, information architecture, user
-                  flow, wireframing, prototyping, testing and iterations.
+                  Developed Android/iOS social media app with a team to connect
+                  tenants.
+                </p>
+                <p>
+                  Guided team through complete UI/UX process: research,
+                  information architecture, wireframing, prototyping, testing,
+                  and iterations.
                 </p>
               </div>
 
@@ -199,14 +230,8 @@ export default function Resume () {
                     <p className='name'>Fiverr</p>
                     <p className='position'>Freelance UI/UX Designer</p>
                   </div>
-                  <p className='date'>Apr 2021 — May 2022</p>
+                  <p className='date'>Apr 2021 — May 2023</p>
                 </div>
-                <p>
-                  With a team, developed an Android/iOS social media app to help
-                  tenants connect with each other. Guide team through full UI/UX
-                  process including research, information architecture, user
-                  flow, wireframing, prototyping, testing and iterations.
-                </p>
               </div>
             </div>
           </section>
